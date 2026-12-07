@@ -392,6 +392,7 @@ def page(filename: str, title: str, description: str, body: str, hero: bool = Tr
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
 <title>{e(full_title)}</title>
 <meta name="description" content="{e(description)}">
 <link rel="canonical" href="{canonical}">
